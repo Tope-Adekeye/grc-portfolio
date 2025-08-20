@@ -1,0 +1,56 @@
+export const timeline = [
+  {
+    company: "Einstein D'ANALYTIQUE INC",
+    title: "AI Governance & GRC Consultant",
+    date: "Jan 2022 - Present",
+    description: "Driving responsible-AI programs and cloud-native security governance for production ML pipelines.",
+    responsibilities: [
+      "Implemented an AI-governance framework mapped to NIST AI RMF, ISO/IEC 23894, and the EU AI Act, raising model transparency and ethical-compliance scores by 60 percent",
+      "Led HIPAA/HITRUST compliance initiatives for healthcare-related payment systems, achieving 100% compliance across 500+ retail locations and protecting PHI for over 1 million customers",
+      "Automated 80% of risk assessment workflows using LogicGate, boosting efficiency by 25% and enhancing audit readiness",
+      "Developed Python scripts to automate compliance evidence collection from AWS environments, reducing audit preparation time by 70% and improving accuracy of control testing",
+      "Performed security risk assessments for 10 production ML systems, identifying bias, drift, and privacy gaps and cutting model-related incidents 35 percent",
+      "Built Python + MLflow audit pipelines that automate evidence collection and explainability checks, improving regulator-ready reporting efficiency 40 percent",
+    ],
+  },
+  {
+    company: "McKesson Health IT",
+    title: "Senior GRC Analyst",
+    date: "Aug 2020 - Dec 2022",
+    description: "Leading cross-industry GRC transformations through automation, vendor risk management, and multi-framework alignment.",
+    responsibilities: [
+      "Designed end-to-end GRC programs that achieved 100 percent certification against ISO 27001, HIPAA, SOX, GDPR, and HITRUST, reducing audit findings 40 percent",
+      "Completed 70 third-party vendor assessments, lowering onboarding risk 30 percent and shortening due-diligence cycles 25 percent",
+      "Stood up ServiceNow, OneTrust, and Vanta platforms with real-time dashboards, cutting risk-mitigation cycle time 35 percent",
+      "Achieved ISO 27001 surveillance compliance across 5 units with zero major non-conformities",
+      "Led SOX and NIST 800-53 gap assessments, resolving 95% of findings within 90 days",
+      "Implemented AWS security controls and configurations across 200+ cloud resources, reducing security findings by 65% and achieving CIS AWS Foundations benchmark compliance",
+    ],
+  },
+  {
+    company: "HP Enterprise",
+    title: "Cybersecurity Compliance Analyst",
+    date: "Jan 2018 - Jul 2020",
+    description: "Overseeing vendor-risk lifecycle and enterprise controls to strengthen overall security posture.",
+    responsibilities: [
+      "Re-engineered Third-Party Risk Management processes, doubling control-testing coverage and reducing unresolved vendor risks 20 percent",
+      "Conducted 100 vendor security reviews and tailored remediation plans, boosting compliance scores 28 percent",
+      "Updated disaster-recovery and business-continuity playbooks to NIST CSF, shrinking Recovery Time Objectives 40 percent",
+      "Automated compliance evidence collection with Python + ServiceNow GRC, trimming monthly reporting effort 45%",
+      "Rolled out a security-awareness program for 1,200 employees that lowered phishing click-through rates 60%",
+    ],
+  },
+  {
+    company: "Pinnacle Mutual",
+    title: "Information Security Analyst (GRC)",
+    date: "Oct 2016 - Dec 2017",
+    description: "Executing regulatory compliance assessments and vulnerability remediation for enterprise systems.",
+    responsibilities: [
+      "Delivered 60 compliance assessments (HIPAA, PCI-DSS, NIST 800-53, ISO 27001) with a 95 percent first-pass audit rate",
+      "Led enterprise risk and vulnerability reviews that closed critical gaps, lowering overall compliance risk 30 percent",
+      "Ran quarterly internal control testing, increasing audit readiness and regulatory alignment 25 percent",
+      "Integrated Splunk and Qualys asset data into RSA Archer for real-time dashboards, boosting risk-visibility 50%",
+      "Authored security policies and SOPs aligned with ISO 27002 and NIST CSF, achieving 100% adoption across business units",
+    ],
+  },
+];
